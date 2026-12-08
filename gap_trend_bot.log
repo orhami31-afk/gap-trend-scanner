@@ -5637,3 +5637,31 @@
 2026-12-08 05:20:00,447 | gap_trend_bot.main           | INFO    | Today's results are live in Supabase - no manual paste needed.
 2026-12-08 05:20:00,448 | gap_trend_bot.main           | INFO    | Updating outcomes for past recommendations...
 2026-12-08 05:20:00,451 | gap_trend_bot.main           | INFO    | Done. Results saved under history/ (backup) and pushed to Supabase if configured.
+2026-12-08 06:30:45,935 | gap_trend_bot.main           | INFO    | Running daily scan across 296 symbols...
+2026-12-08 06:30:45,935 | gap_trend_bot.scanner        | INFO    | ======================================================================
+2026-12-08 06:30:45,935 | gap_trend_bot.scanner        | INFO    | Starting daily scan | watchlist size = 296
+2026-12-08 06:30:46,586 | gap_trend_bot.sentiment      | INFO    | Sentiment SPY: close=721.14 sma20=733.38 healthy=False
+2026-12-08 06:30:46,777 | gap_trend_bot.sentiment      | INFO    | Sentiment QQQ: close=644.16 sma20=659.17 healthy=False
+2026-12-08 06:30:54,261 | yfinance                     | ERROR   | $WBD: possibly delisted; no price data found  (period=35d)
+2026-12-08 06:30:56,350 | yfinance                     | ERROR   | $SQ: No data found, symbol may be delisted
+2026-12-08 06:31:03,505 | yfinance                     | ERROR   | $MMC: No data found, symbol may be delisted
+2026-12-08 06:31:06,157 | yfinance                     | ERROR   | $BK: possibly delisted; no price data found  (period=35d)
+2026-12-08 06:31:08,109 | yfinance                     | ERROR   | $FI: possibly delisted; no price data found  (period=35d)
+2026-12-08 06:31:28,534 | yfinance                     | ERROR   | $PXD: No data found, symbol may be delisted
+2026-12-08 06:31:31,412 | yfinance                     | ERROR   | $HES: No data found, symbol may be delisted
+2026-12-08 06:31:31,642 | yfinance                     | ERROR   | $CTRA: possibly delisted; no price data found  (period=35d)
+2026-12-08 06:31:32,208 | yfinance                     | ERROR   | $MRO: No data found, symbol may be delisted
+2026-12-08 06:31:34,190 | yfinance                     | ERROR   | $AVB: possibly delisted; no price data found  (period=35d)
+2026-12-08 06:31:37,902 | yfinance                     | ERROR   | $NOVA: No data found, symbol may be delisted
+2026-12-08 06:31:40,995 | yfinance                     | ERROR   | $SAVE: No data found, symbol may be delisted
+2026-12-08 06:31:45,576 | yfinance                     | ERROR   | $QRVO: possibly delisted; no price data found  (period=35d)
+2026-12-08 06:31:47,131 | yfinance                     | ERROR   | $SAVA: No data found, symbol may be delisted
+2026-12-08 06:31:47,892 | yfinance                     | ERROR   | $EXAS: possibly delisted; no price data found  (period=35d)
+2026-12-08 06:31:48,996 | gap_trend_bot.universe       | INFO    | Universe filter: 280 -> 0 symbols passed stage 1
+2026-12-08 06:31:48,997 | gap_trend_bot.trades         | INFO    | SCAN SUMMARY | scanned=296 | passed_universe_filter=0 | entry_signals=0
+2026-12-08 06:31:48,997 | gap_trend_bot.main           | INFO    | Found 0 qualifying setups today.
+2026-12-08 06:31:48,997 | gap_trend_bot.history        | INFO    | Saved 0 results to history/scan_2026-12-08.json
+2026-12-08 06:31:48,997 | gap_trend_bot.supabase       | INFO    | No scan results today - nothing to push.
+2026-12-08 06:31:48,997 | gap_trend_bot.main           | INFO    | Today's results are live in Supabase - no manual paste needed.
+2026-12-08 06:31:48,997 | gap_trend_bot.main           | INFO    | Updating outcomes for past recommendations...
+2026-12-08 06:31:49,001 | gap_trend_bot.main           | INFO    | Done. Results saved under history/ (backup) and pushed to Supabase if configured.
